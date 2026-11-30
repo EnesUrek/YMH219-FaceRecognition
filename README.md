@@ -48,13 +48,13 @@ OpenCvSharp kütüphanesi kullanılarak kameradan veya görüntü dosyasından a
 
 ## Ekran Görüntüleri
 
-![Kameradan yüz algılama ve tanıma](screenshots/1796048675482_image.png)
+![Model eğitilmeden önce yüz algılama](screenshots/ekran1.png)
 
-*Kameradan yüz algılama ve tanıma*
+*Model eğitilmeden önce: kameradan yüz algılama (sarı çerçeve)*
 
-![Örnek kaydetme ve model eğitimi](screenshots/1796049117403_image.png)
+![Eğitilmiş model ile yüz tanıma](screenshots/ekran2.png)
 
-*Örnek kaydetme ve model eğitimi*
+*Model eğitildikten sonra: yüzün etiketi ve güven oranıyla tanınması (yeşil çerçeve)*
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
