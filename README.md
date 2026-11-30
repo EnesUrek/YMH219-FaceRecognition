@@ -48,11 +48,11 @@ OpenCvSharp kütüphanesi kullanılarak kameradan veya görüntü dosyasından a
 
 ## Ekran Görüntüleri
 
-![Kameradan yüz algılama ve tanıma](screenshots/ekran1.png)
+![Kameradan yüz algılama ve tanıma](screenshots/1796048675482_image.png)
 
 *Kameradan yüz algılama ve tanıma*
 
-![Örnek kaydetme ve model eğitimi](screenshots/ekran2.png)
+![Örnek kaydetme ve model eğitimi](screenshots/1796049117403_image.png)
 
 *Örnek kaydetme ve model eğitimi*
 
